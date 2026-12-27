@@ -1,0 +1,38 @@
+[
+  {
+    "product": "Finch R1",
+    "market": "US",
+    "feature": "Voice reminders",
+    "status": "beta",
+    "value": "Paired phone required",
+    "source": "https://example.org/us/notes",
+    "observed": "2026-04-01"
+  },
+  {
+    "product": "Finch R1",
+    "market": "US",
+    "feature": "Retail price",
+    "status": "shipping",
+    "value": "USD 149",
+    "source": "https://example.org/us/store",
+    "observed": "2026-04-01"
+  },
+  {
+    "product": "Finch R1",
+    "market": "GB",
+    "feature": "Voice reminders",
+    "status": "beta",
+    "value": "Paired phone required",
+    "source": "https://example.org/gb/notes",
+    "observed": "2026-04-01"
+  },
+  {
+    "product": "Finch R1",
+    "market": "GB",
+    "feature": "Retail price",
+    "status": "shipping",
+    "value": "GBP 149",
+    "source": "https://example.org/gb/store",
+    "observed": "2026-04-01"
+  }
+]
